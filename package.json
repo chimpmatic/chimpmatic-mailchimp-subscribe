@@ -1,0 +1,60 @@
+{
+  "name": "chimpmatic-mailchimp-subscribe",
+  "version": "1.0.0",
+  "description": "A drop-in Mailchimp newsletter subscribe form for React and Next.js. Server-side API integration — your API key never touches the browser.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./handler": {
+      "types": "./dist/handler.d.ts",
+      "import": "./dist/handler.mjs",
+      "require": "./dist/handler.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mailchimp",
+    "newsletter",
+    "subscribe",
+    "form",
+    "react",
+    "nextjs",
+    "email",
+    "signup",
+    "mailing-list",
+    "chimpmatic"
+  ],
+  "author": "ChimpMatic <hello@chimpmatic.com> (https://chimpmatic.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chimpmatic/chimpmatic-mailchimp-subscribe"
+  },
+  "homepage": "https://chimpmatic.com",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
